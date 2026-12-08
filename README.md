@@ -143,4 +143,39 @@ Additional project reports:
 - [Executive Summary](reports/executive_summary.md)
 - [Presentation Slides](reports/slides.pdf)
 
-## 9. Key
+## 9. Key Findings and Recommendations
+
+### Key Findings
+
+- **Data quality:** 15,020 original transaction records were cleaned, resulting in 14,945 valid transactions.
+- **Transaction success:** 13,730 transactions were successful, representing a success rate of 91.87%.
+- **Transaction value:** Successful transactions generated KES 18,327,240.39, with an average transaction amount of KES 1,334.83.
+- **Product performance:** Send Money generated the highest successful transaction value at KES 6,424,076.33.
+- **Acquisition channels:** Social Media recorded the highest successful transaction value at KES 5,525,762.82.
+- **Monthly performance:** May recorded the highest successful transaction value at KES 5,165,758.84.
+- **A/B experiment:** Group B recorded a conversion rate of 15.23%, compared with 12.10% for Group A. The chi-square test produced a p-value of 0.014686, indicating a statistically significant difference at the 5% significance level.
+
+### Recommendations
+
+1. Investigate failed and reversed transactions to identify potential payment reliability issues.
+2. Monitor Send Money performance because it generated the highest product transaction value.
+3. Evaluate Social Media and Agent acquisition channels using actual campaign costs and customer-quality measures.
+4. Conduct further controlled experiments to validate the Group B conversion improvement before making implementation decisions.
+5. Continue monitoring customer activity and cohort retention over longer periods.
+
+### Limitations
+
+- The datasets are synthetic and do not represent actual PesaPap business performance.
+- Acquisition channels and customer characteristics were generated independently of transaction behaviour; observed differences do not establish causal relationships.
+- The analysis covers January to June 2026.
+- Later customer cohorts have shorter observation periods, limiting direct retention comparisons.
+- The A/B experiment is simulated and should not be treated as evidence of real-world conversion improvements.
+
+## 10. Author
+
+**Author:** Charles David  
+**Track:** B - Fintech and Mobile Money  
+**Project:** PLP Assignment 6A - End-to-End Capstone Project
+
+**GitHub Repository:**  
+https://github.com/Charles-349/plp-capstone-b-charles-david
