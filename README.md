@@ -69,9 +69,11 @@ The repository will contain:
 
 Detailed instructions will be finalized after the data pipeline and dashboard are completed.
 
-## 8. Dashboard
+## Visual Dashboard
 
-Dashboard link: To be added after publishing the Looker Studio dashboard.
+The PesaPap executive performance dashboard presents transaction performance, product performance, acquisition channel performance and A/B experiment results.
+
+[View PesaPap Executive Dashboard](reports/pesapap_dashboard.png)
 
 ## 9. Key Findings and Recommendations
 
