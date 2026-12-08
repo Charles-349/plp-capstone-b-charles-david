@@ -6,15 +6,17 @@ PesaPap is a simulated Kenyan digital-payments product. Its growth team wants to
 
 Management needs evidence to decide where to invest in customer acquisition, customer engagement and retention initiatives.
 
+This project demonstrates how data analytics can support these decisions using Python, SQL, exploratory data analysis and statistical testing.
+
 ## 2. Project Objectives
 
-This project will:
+This project aims to:
 
 - Analyse transaction behaviour and transaction value.
 - Measure customer activity and engagement.
 - Compare acquisition-channel performance.
 - Analyse customer retention using monthly signup cohorts.
-- Identify customer segments and opportunities to reduce churn.
+- Identify customer segments and opportunities to improve retention.
 - Provide evidence-based recommendations to stakeholders.
 
 ## 3. Analytical Questions
@@ -27,9 +29,21 @@ This project will:
 
 ## 4. Dataset
 
-The project will use reproducible synthetic PesaPap datasets generated with Python.
+The project uses reproducible synthetic PesaPap datasets generated with Python.
 
-The datasets will include pseudonymous user records, mobile-money transactions and experiment records. Dataset sizes, fields, data source, licence and generation instructions will be documented in `data/README.md`.
+| Dataset | Rows | Columns |
+|---|---:|---:|
+| Users | 3,000 | 8 |
+| Transactions (original) | 15,020 | 9 |
+| Experiment | 3,000 | 3 |
+
+The datasets contain pseudonymous user records, mobile-money transactions and simulated A/B experiment records.
+
+The transaction data covers January to June 2026. The generator uses a fixed random seed to support reproducibility.
+
+**Important:** These are synthetic datasets. They do not represent actual PesaPap customers, transactions or business performance.
+
+Dataset fields, generation instructions, data quality considerations and the Ethics & Privacy Statement are documented in `data/README.md`.
 
 ## 5. Tools and Technologies
 
@@ -40,47 +54,93 @@ The datasets will include pseudonymous user records, mobile-money transactions a
 - SciPy
 - SQLite
 - SQL
+- Jupyter Notebook
 - Google Colab
-- Looker Studio
-- Microsoft Excel
 - GitHub
 
 ## 6. Repository Structure
 
-The repository will contain:
+```text
+plp-capstone-b-charles-david/
+│
+├── data/
+│   ├── README.md
+│   └── generate_data.py
+│
+├── src/
+│   └── cleaning.py
+│
+├── notebooks/
+│   ├── README.md
+│   ├── 01_cleaning.ipynb
+│   ├── 02_eda.ipynb
+│   └── 03_analysis.ipynb
+│
+├── sql/
+│   └── queries.sql
+│
+├── reports/
+│   ├── executive_summary.md
+│   ├── pesapap_dashboard.png
+│   └── slides.pdf
+│
+├── requirements.txt
+└── README.md
+```
 
-- `data/` - Dataset documentation and generator.
-- `src/` - Reusable data-cleaning functions.
-- `notebooks/` - Cleaning, EDA and analysis notebooks.
-- `sql/` - Commented analytical SQL queries.
-- `reports/` - Executive summary, visual report and presentation slides.
-- `requirements.txt` - Python dependencies.
+The `reports/` folder also contains supporting analytical charts.
 
 ## 7. How to Run
 
-1. Clone the public GitHub repository.
-2. Install dependencies using `pip install -r requirements.txt`.
-3. Generate the datasets using the provided generator script.
-4. Run the notebooks in order:
+### Requirements
+
+Python 3.9 or later is recommended.
+
+### Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Charles-349/plp-capstone-b-charles-david.git
+   ```
+
+2. Navigate into the project directory:
+
+   ```bash
+   cd plp-capstone-b-charles-david
+   ```
+
+3. Install the required dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Generate the datasets:
+
+   ```bash
+   python data/generate_data.py
+   ```
+
+5. Run the notebooks in the following order:
+
    - `notebooks/01_cleaning.ipynb`
    - `notebooks/02_eda.ipynb`
    - `notebooks/03_analysis.ipynb`
-5. Open the generated dashboard and stakeholder reports.
 
-Detailed instructions will be finalized after the data pipeline and dashboard are completed.
+The cleaning notebook audits and cleans the transaction data and loads the resulting tables into SQLite. The EDA and analysis notebooks perform exploratory analysis, SQL queries, KPI calculations and statistical testing.
 
-## Visual Dashboard
+The generated CSV files and SQLite database are excluded from Git through `.gitignore`. Run the generator before executing the notebooks.
 
-The PesaPap executive performance dashboard presents transaction performance, product performance, acquisition channel performance and A/B experiment results.
+## 8. Visual Dashboard and Reports
 
-[View PesaPap Executive Dashboard](reports/pesapap_dashboard.png)
+The PesaPap executive dashboard presents key performance indicators, monthly successful transaction value, product performance, acquisition-channel performance and A/B experiment results.
 
-## 9. Key Findings and Recommendations
+**[View the PesaPap Executive Dashboard](reports/pesapap_dashboard.png)**
 
-To be completed after the analysis is validated.
+Additional project reports:
 
-## 10. Author
+- [Executive Summary](reports/executive_summary.md)
+- [Presentation Slides](reports/slides.pdf)
 
-**Author:** Charles David  
-**Track:** B - Fintech and Mobile Money  
-**Project:** PLP Assignment 6A - End-to-End Capstone Project
+## 9. Key
